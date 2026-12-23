@@ -1,0 +1,18 @@
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets & local config
+.env
+config.h
+secrets.h
+
+# Logs & OS clutter
+*.log
+Thumbs.db
+.DS_Store
+
+# Local build outputs
+build/
